@@ -37,7 +37,7 @@ include = ["hado*"]
 include-package-data = true
 
 [tool.setuptools.package-data]
-"hado" = ["**/*.json", "**/*.npy", "**/*.csv"]
+"hado" = ["**/*.json", "**/*.npy", "**/*.csv", "**/*.hado"]
 
 [project.optional-dependencies]
 docs = [
