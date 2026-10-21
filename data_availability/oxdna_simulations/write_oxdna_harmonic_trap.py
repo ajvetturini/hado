@@ -101,16 +101,16 @@ if SHOW:
         x=x_vals,
         y=y_vals,
         z=z_vals,
-        mode='markers+text',  # Updated mode to include text
-        text=text_labels,  # Assign the labels
-        textposition="middle center",  # Center the text on the dot
+        mode='markers+text',  
+        text=text_labels,  
+        textposition="middle center",  
         marker=dict(
             size=sizes,
             color=colors,
             line=dict(width=0)
         ),
         textfont=dict(
-            color='black',  # White text usually pops better on blue dots
+            color='black', 
             size=22
         )
     )])
