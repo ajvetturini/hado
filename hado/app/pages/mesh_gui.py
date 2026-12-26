@@ -805,7 +805,7 @@ def _normalize_edges(edges: list) -> list:
 
 
 def _extract_sequence_metrics(manager: HadoManager, model) -> tuple[bool, int, list]:
-    worked, sequences = manager.get_sequences(model)
+    worked, sequences = manager.get_sequences()
     scaffold_nt_count = int(np.sum(model.get_scaffold_nucleotides()))
     if not worked:
         lengths = [len(i) for i in sequences]

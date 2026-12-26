@@ -227,20 +227,8 @@ class HadoManager:
         self.scaffold_args.clear_custom_cross_section()
         self.nucleotide_level_model = None
 
-    def _resolve_nucleotide_model(
-            self,
-            nucleotide_model: HadoNucleotideModel | dict | None = None,
-    ) -> HadoNucleotideModel:
-        if nucleotide_model is None:
-            nucleotide_model = self.nucleotide_level_model
-        elif isinstance(nucleotide_model, dict):
-            nucleotide_model = HadoNucleotideModel.load_from_dict(
-                self.geometry,
-                self.scaffold_args,
-                self.staple_args,
-                nucleotide_model,
-            )
-
+    def _resolve_nucleotide_model(self) -> HadoNucleotideModel:
+        nucleotide_model = self.nucleotide_level_model
         if not isinstance(nucleotide_model, HadoNucleotideModel):
             raise ValueError(
                 "ERROR: No nucleotide-level model is available. Run the manager or load a saved model first."
@@ -413,10 +401,9 @@ class HadoManager:
             self.nucleotide_level_model._sc_design = None
             self.nucleotide_level_model._oxdna_system = None
 
-    def write_sequences(self, nucleotide_model: HadoNucleotideModel = None, filepath: str | Path = ".",
-                        filename_no_extension: str = None):
+    def write_sequences(self, filepath: str | Path = ".", filename_no_extension: str = None):
         """ Sequences the HadoNucleotideModel and exports a CSV """
-        nucleotide_model = self._resolve_nucleotide_model(nucleotide_model)
+        nucleotide_model = self._resolve_nucleotide_model()
         fname = self.design_name if filename_no_extension is None else filename_no_extension
         worked, _ = sequence_design(
             nucleotide_model,
@@ -431,9 +418,9 @@ class HadoManager:
             raise ValueError('ERROR: Unable to write sequences, the number of scaffold nucleotides required is '
                              'too long for the scaffold')
 
-    def get_sequences(self, nucleotide_model: HadoNucleotideModel = None) -> tuple[bool, list]:
+    def get_sequences(self) -> tuple[bool, list]:
         """Return scaffold/staple sequence rows without writing a CSV file."""
-        nucleotide_model = self._resolve_nucleotide_model(nucleotide_model)
+        nucleotide_model = self._resolve_nucleotide_model()
         # Blank filepath / filename no extension because just returning sequences
         return sequence_design(
             nucleotide_model,
@@ -445,31 +432,28 @@ class HadoManager:
             False,
         )
 
-    def write_cadnano(self, nucleotide_model: HadoNucleotideModel = None,
-                      filepath: str | Path = ".", filename_no_extension: str = None):
+    def write_cadnano(self, filepath: str | Path = ".", filename_no_extension: str = None):
         """ Write cadnano json file using the default design_name of the manager (unless filename_no_extension
         specified as an override) """
-        nucleotide_model = self._resolve_nucleotide_model(nucleotide_model)
+        nucleotide_model = self._resolve_nucleotide_model()
         fname = self.design_name if filename_no_extension is None else filename_no_extension
         write_cadnano(fname, nucleotide_model, self.verbose, filepath=filepath)
 
-    def write_scadnano(self, nucleotide_model: HadoNucleotideModel = None,
-                       filepath: str | Path = ".", filename_no_extension: str = None):
+    def write_scadnano(self, filepath: str | Path = ".", filename_no_extension: str = None):
         """ Write scadnano sc file using the default design_name of the manager (unless filename_no_extension
         specified as an override) """
-        nucleotide_model = self._resolve_nucleotide_model(nucleotide_model)
+        nucleotide_model = self._resolve_nucleotide_model()
         fname = self.design_name if filename_no_extension is None else filename_no_extension
         self._set_scadnano(nucleotide_model)
         write_scadnano(fname, nucleotide_model, filepath=filepath)
 
-    def write_oxdna(self, nucleotide_model: HadoNucleotideModel = None, use_old_top: bool = True,
-                    filepath: str | Path = ".", filename_no_extension: str = None,
-                    ):
+    def write_oxdna(self, use_old_top: bool = True, filepath: str | Path = ".",
+                    filename_no_extension: str = None):
         """ Write oxDNA top and dat files using the default design_name of the manager (unless filename_no_extension
         specified as an override). The use_old_top can eb set True / False for formatting purposes (if you have
         an old version of oxDNA installed, leave use_old_top=True.
         """
-        nucleotide_model = self._resolve_nucleotide_model(nucleotide_model)
+        nucleotide_model = self._resolve_nucleotide_model()
         fname = self.design_name if filename_no_extension is None else filename_no_extension
         self._set_oxdna(nucleotide_model)
         write_oxDNA(
@@ -480,9 +464,8 @@ class HadoManager:
             verbose=self.verbose,
         )
 
-    def write_oxview(self, nucleotide_model: HadoNucleotideModel = None,
-                     filepath: str | Path = ".", filename_no_extension: str = None):
-        nucleotide_model = self._resolve_nucleotide_model(nucleotide_model)
+    def write_oxview(self, filepath: str | Path = ".", filename_no_extension: str = None):
+        nucleotide_model = self._resolve_nucleotide_model()
         fname = self.design_name if filename_no_extension is None else filename_no_extension
         self._set_oxdna(nucleotide_model)
         write_oxView(
@@ -492,30 +475,29 @@ class HadoManager:
             verbose=self.verbose,
         )
 
-    def get_cadnano_json(self, nucleotide_model: HadoNucleotideModel = None, filename_no_extension: str = None):
-        nucleotide_model = self._resolve_nucleotide_model(nucleotide_model)
+    def get_cadnano_json(self, filename_no_extension: str = None):
+        nucleotide_model = self._resolve_nucleotide_model()
         fname = self.design_name if filename_no_extension is None else filename_no_extension
         return get_cadnano_json(fname, nucleotide_model, self.verbose)
 
-    def get_scadnano_json(self, nucleotide_model: HadoNucleotideModel = None):
-        nucleotide_model = self._resolve_nucleotide_model(nucleotide_model)
+    def get_scadnano_json(self):
+        nucleotide_model = self._resolve_nucleotide_model()
         self._set_scadnano(nucleotide_model)
         return get_scadnano_json(nucleotide_model)
 
-    def get_oxview_json(self, nucleotide_model: HadoNucleotideModel = None):
-        nucleotide_model = self._resolve_nucleotide_model(nucleotide_model)
+    def get_oxview_json(self):
+        nucleotide_model = self._resolve_nucleotide_model()
         self._set_oxdna(nucleotide_model)
         return get_oxview_json(nucleotide_model)
 
-    def get_oxdna_strings(self, nucleotide_model: HadoNucleotideModel = None, use_old_top: bool = True):
-        nucleotide_model = self._resolve_nucleotide_model(nucleotide_model)
+    def get_oxdna_strings(self, use_old_top: bool = True):
+        nucleotide_model = self._resolve_nucleotide_model()
         self._set_oxdna(nucleotide_model)
         return get_oxDNA_strings(nucleotide_model, use_old_top, verbose=self.verbose)
 
-    def get_oxview_json_and_oxdna_strings(self, nucleotide_model: HadoNucleotideModel = None,
-                                          use_old_top: bool = True):
+    def get_oxview_json_and_oxdna_strings(self, use_old_top: bool = True):
         """ This method is for easier grabbing of both strings for GUI export """
-        nucleotide_model = self._resolve_nucleotide_model(nucleotide_model)
+        nucleotide_model = self._resolve_nucleotide_model()
         self._set_oxdna(nucleotide_model)
         return get_oxView_json_and_oxDNA_Strings(
             nucleotide_model,
@@ -528,6 +510,57 @@ class HadoManager:
         assert scale > 0, 'ERROR: Scaling must be larger than 0'
         self.geometry.scale(scale)
         self.nucleotide_level_model = None  # Reset (just in case)
+
+    def get_membership_json(self):
+        """
+        Returns a json file that details:
+        1) Which oxDNA helix bundles belong to a vertex (i.e., which bundles are matched via nanotube_vertex_matching)
+        2) Which nucleotides belong to each individual helix within the bundle. These are sorted by Euclidean
+            distance to the vertex for later use in design otpimzation.
+        Only shared junctions (vertices with more than one incident bundle) are included.
+
+        This is useful for analyzing oxDNA trajectories (i.e., knowing which groups the nucleotides already belong to)
+        """
+        from hado.core.automation.adapters.oxdna import _OXDNA_NM_TO_UNITS
+
+        if self.nucleotide_level_model is None:
+            raise ValueError('Run the manager before requesting nucleotide membership.')
+        self._set_oxdna(self.nucleotide_level_model)
+        system = self.nucleotide_level_model.get_oxdna_system()
+        helix_to_bundle = self.nucleotide_level_model.get_helix_to_bundle()
+
+        # Initialize dictionaries to store nucleotides by arm and helix
+        particles_by_arm = {}
+        for monomer in system.dat.values():
+            helix = int(monomer['helix'])
+            arm = int(helix_to_bundle[helix])
+            helices = particles_by_arm.setdefault(arm, {})
+            helices.setdefault(helix, []).append(monomer)
+
+        membership = {}
+        for arm, edge in enumerate(self.nucleotide_level_model.get_idx_edge_map()):
+            for vertex in edge:
+                vertex = int(vertex)
+                # Vertex coordinates currently in nm,  convert to oxDNA units for sorting
+                junction = np.asarray(self.nucleotide_level_model.get_point(vertex), dtype=float) * _OXDNA_NM_TO_UNITS
+                helices = {}
+                for helix, monomers in sorted(particles_by_arm.get(arm, {}).items()):
+                    indices = np.array([m['id'] for m in monomers], dtype=int)
+                    offsets = np.array([m['p'] for m in monomers], dtype=float) - junction
+                    distances_squared = np.einsum('ij,ij->i', offsets, offsets)
+                    order = np.lexsort((indices, distances_squared))
+                    helices[str(helix)] = indices[order].tolist()
+                membership.setdefault(str(vertex), {})[str(arm)] = helices
+
+        return {vertex: arms for vertex, arms in membership.items() if len(arms) > 1}
+
+    def write_membership_json(self, filepath: str | Path = '.', filename_no_extension: str = None):
+        membership = self.get_membership_json()
+        name = self.design_name if filename_no_extension is None else filename_no_extension
+        output_dir = Path(filepath)
+        output_dir.mkdir(parents=True, exist_ok=True)
+        output_path = output_dir / f'{name}_membership.json'
+        output_path.write_text(json.dumps(membership, indent=2) + '\n', encoding='utf-8')
 
     def _set_scadnano(self, nucleotide_model: HadoNucleotideModel):
         if nucleotide_model.scadnano_not_set():

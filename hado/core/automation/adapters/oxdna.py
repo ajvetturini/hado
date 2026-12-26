@@ -275,7 +275,7 @@ class OxDNASystem:
     def _get_strand_sequences(self):
         fallback = self._get_fallback_strand_sequences()
         try:
-            worked, rows = self.manager.get_sequences(self.model)
+            worked, rows = self.manager.get_sequences()
         except Exception as exc:
             emit_runtime_message(
                 f"WARNING: Unable to sequence for oxDNA export due to error {exc}, "
