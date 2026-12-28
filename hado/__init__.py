@@ -2,6 +2,7 @@
 from .core.utils import ScaffoldArgs, StapleArgs, Geometry
 from .core.automation.pipeline.manager import HadoManager
 from .core.automation.model.nucleotide_model import HadoNucleotideModel
+from .core.automation.routing.lattice import LatticeConfig, get_lattice_config
 
 __all__ = [
     "HadoManager",
@@ -9,4 +10,6 @@ __all__ = [
     "StapleArgs",
     "Geometry",
     "HadoNucleotideModel",
+    "LatticeConfig",
+    "get_lattice_config",
 ]

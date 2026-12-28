@@ -7,6 +7,28 @@ However, the `HadoManager` required the `Geometry`, `StapleArgs`, and `ScaffoldA
 
 Please see the Tutorial notebook for a walk-through on how to use this package.
 
+Custom lattice configurations can be passed directly to a manager. Use
+``dataclasses.replace`` to customize a built-in definition, or construct a
+``LatticeConfig`` with your own geometry and crossover rules:
+
+.. code-block:: python
+
+   from dataclasses import replace
+   from hado import HadoManager, get_lattice_config
+
+   custom = replace(get_lattice_config("dna_square"),
+                    name="my_square", inter_helix_gap=1.2)
+   manager = HadoManager.load_default("Y junction")
+   manager.set_lattice_config(custom)
+   manager.run()
+
+When constructing a manager, use ``HadoManager("design", geometry,
+lattice_config=custom)``. ``ScaffoldArgs(lattice_config=custom)`` is also
+supported. Each design retains its own configuration, including when saved
+and loaded. ``manager.set_lattice_type("dna_honeycomb")`` switches back to a
+built-in definition. A custom ``grid_type`` also requires a compatible
+cross-section generator, supplied with ``manager.set_cross_section_generator``.
+
 Note that the API documentation has been auto-generated using Sphinx, if you have specific questions please reach out or open a GitHub Issue and I will try and help out as much as I can.
 
 .. autofunction:: hado.HadoManager
@@ -14,3 +36,5 @@ Note that the API documentation has been auto-generated using Sphinx, if you hav
 .. autoclass:: hado.StapleArgs
 .. autoclass:: hado.Geometry
 .. autoclass:: hado.HadoNucleotideModel
+.. autoclass:: hado.LatticeConfig
+.. autofunction:: hado.get_lattice_config

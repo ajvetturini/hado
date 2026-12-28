@@ -50,7 +50,7 @@ def get_cadnano_json(filename_no_extension: str, design: HadoNucleotideModel, ve
     return temp.get_json_data()
 
 
-def _transform_3D_positions_to_grid_locations(design: HadoNucleotideModel, lattice_type, precision,
+def _transform_3D_positions_to_grid_locations(design: HadoNucleotideModel, precision,
                                              allow_custom_cross_section: bool = False):
     """ Transforms a list of (X, Y) locations into the proper 2D grid elements (row, col) when exporting to caDNAno. """
     # This is super hacky and I need to fix it later on if I expand to different grid types but
@@ -65,12 +65,12 @@ def _transform_3D_positions_to_grid_locations(design: HadoNucleotideModel, latti
             raise ValueError('ERROR: caDNAno export is disabled for custom cross-sections.')
         return _get_abstract_mapping_cadnano(locations, precision)
 
-    lattice_key = lattice_type.lower()
-    if lattice_key == 'dna_honeycomb':
+    lattice_key = design.scaffold_args.lattice_config.grid_type
+    if lattice_key == 'honeycomb':
         return get_honeycomb_mapping_cadnano(spacing_length, locations, precision)
-    if lattice_key == 'dna_square':
+    if lattice_key == 'square':
         return get_square_mapping_cadnano(spacing_length, locations, precision)
-    raise ValueError('ERROR: Only dna_honeycomb and dna_square exports are currently configured.')
+    raise ValueError('ERROR: Only honeycomb and square grid exports are currently configured.')
 
 
 def _design_uses_custom_cross_section(design: HadoNucleotideModel) -> bool:
@@ -363,7 +363,6 @@ class CaDNAnoWriter:
 
         # Create the scaffold geometry (currently using just 1 constant geometry for all HelixBundle groups
         transformed_helix_groups = _transform_3D_positions_to_grid_locations(self.design,
-                                                                             self.design.scaffold_args.lattice_type,
                                                                              self._cadnano_export_precision,
                                                                              self._allow_custom_cross_section,
                                                                              )

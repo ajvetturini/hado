@@ -3,14 +3,13 @@ from __future__ import annotations
 import numpy as np
 
 from hado.core.automation.routing.cross_sections import get_cross_section
-from hado.core.automation.routing.lattice import get_lattice_config
 from hado.core.automation.model.crossover_maps import define_xover_maps
 from hado.core.utils import get_color_palette
 
 
 def build_initial_model_state(model, max_cross_section_size_override: bool = False, diagnostics=None) -> dict:
     """Build the initial private state for a nucleotide-level model."""
-    lattice_config = get_lattice_config(model.scaffold_args.lattice_type)
+    lattice_config = model.scaffold_args.lattice_config
     state = lattice_config.as_model_attributes()
     largest_edge_length, largest_xsect = _get_model_extents(model, state["_axial_rise"], state["_period"])
 

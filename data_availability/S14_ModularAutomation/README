@@ -1,0 +1,10 @@
+
+These are some example scripts showing how to replace individual pieces of the HadoManager while retaining the
+underlying automation pipeline. As long as you do not over-ride the HadoManager.run() method, the automation
+will follow the same steps as the original HadoManager.
+
+xsect_and_crossover_patterns.py: Replaces the cross-section that the duplexes are arranged around and provides
+    user-defined, periodic crossover rules (i.e., # bps between crossovers)
+
+break_points_3d.py: Uses oxDNA positional data to place staple breakpoints such that they face outwards while
+    using the same dynamic stapling algorithm.

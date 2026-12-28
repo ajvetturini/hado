@@ -1,10 +1,16 @@
+from __future__ import annotations
+
 from pathlib import Path
+from typing import TYPE_CHECKING
 import colorsys
 
 import numpy as np
 import warnings
 
 from hado.app.scaffold_geometry import get_scaffold_sequence
+
+if TYPE_CHECKING:
+    from hado.core.automation.routing.lattice import LatticeConfig
 
 ## GLOBAL PARAMETERS ##
 MIN_ALLOWABLE_EDGE_LENGTH_NTS = 38  # Based on my own experimentation, shorter edges may have issues post-mitering
@@ -45,6 +51,10 @@ class ScaffoldArgs:
         Defaults to 'dna_honeycomb'. Use 'dna_square' for square-grid caDNAno-style designs.
     :type lattice_type: str, optional
 
+    :param lattice_config: A designer-defined LatticeConfig, overriding lattice_type.
+        The full definition is retained when saving and loading designs.
+    :type lattice_config: LatticeConfig, optional
+
     :param overfill_or_underfill: strategy for filling.
         **Note:** Not used in hollowframe; applies only to odd-N per helix wireframe.
         Defaults to 'underfill'.
@@ -58,6 +68,7 @@ class ScaffoldArgs:
                  overfill_or_underfill: str = 'overfill',
                  custom_cross_section=None,
                  cross_section_generator=None,
+                 lattice_config: LatticeConfig | dict | None = None,
                  ):
 
         scaffold_name = scaffold_sequence.lower()
@@ -78,7 +89,13 @@ class ScaffoldArgs:
         self.overfill_or_underfill = overfill_or_underfill.lower()
         self.N_per_edge_threshold = 2 if self.overfill_or_underfill == 'underfill' else 1
         self.grid_style = grid_style.lower()
-        self.lattice_type = lattice_type.lower()
+        if lattice_config is None:
+            self.lattice_type = lattice_type
+        else:
+            if isinstance(lattice_config, dict):
+                from hado.core.automation.routing.lattice import LatticeConfig
+                lattice_config = LatticeConfig.from_dict(lattice_config)
+            self.lattice_config = lattice_config
         self.custom_cross_section = None
         self.cross_section_generator = None
         if custom_cross_section is not None:
@@ -89,12 +106,40 @@ class ScaffoldArgs:
             raise ValueError("ERROR: Args.overfill_or_underfill can only be set to `overfill` or `underfilll`")
         if self.grid_style != "hollow":
             raise ValueError("ERROR: Only hollow-frame structures supported as of now.")
-        if self.lattice_type not in ["dna_honeycomb", "dna_square"]:
-            raise ValueError("ERROR: Only `dna_honeycomb` and `dna_square` grids are supported as of now.")
+
+    @property
+    def lattice_config(self) -> LatticeConfig:
+        """The complete lattice definition used by this design."""
+        return self._lattice_config
+
+    @lattice_config.setter
+    def lattice_config(self, config: LatticeConfig) -> None:
+        from hado.core.automation.routing.lattice import LatticeConfig
+
+        if not isinstance(config, LatticeConfig):
+            raise TypeError('ERROR: lattice_config must be a LatticeConfig.')
+        self._lattice_config = config
+
+    @property
+    def lattice_type(self) -> str:
+        """The active lattice name, including a custom configuration's name."""
+        return self.lattice_config.name
+
+    @lattice_type.setter
+    def lattice_type(self, lattice_type: str) -> None:
+        from hado.core.automation.routing.lattice import get_lattice_config
+
+        self.lattice_config = get_lattice_config(lattice_type)
 
     def to_dict(self):
         """Return constructor-compatible scaffold settings for JSON serialization."""
+        from hado.core.automation.routing.lattice import SUPPORTED_LATTICE_TYPES, get_lattice_config
+
         data = dict(self.__dict__)
+        lattice = data.pop('_lattice_config')
+        data['lattice_type'] = lattice.name
+        if lattice.name not in SUPPORTED_LATTICE_TYPES or lattice != get_lattice_config(lattice.name):
+            data['lattice_config'] = lattice.to_dict()
         del data['N_per_edge_threshold']
         del data['min_edge_length_in_bp']
 

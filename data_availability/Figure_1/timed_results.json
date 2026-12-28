@@ -1,0 +1,2110 @@
+{
+  "annulus_mesh_2": {
+    "input_file": "annulus_mesh.hado",
+    "N per edge": 2,
+    "runtime": 1.7784247500094352,
+    "num_nts": 5000,
+    "num_staples": 120,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 20,
+    "# edges": 30,
+    "edge_length_min_nm": 21.569378206032123,
+    "edge_length_mean_nm": 26.18529689596046,
+    "edge_length_max_nm": 35.17791226582508,
+    "lattice_type": "dna_honeycomb"
+  },
+  "annulus_mesh_3": {
+    "input_file": "annulus_mesh.hado",
+    "N per edge": 3,
+    "runtime": 3.900846625008853,
+    "num_nts": 8774,
+    "num_staples": 213,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 20,
+    "# edges": 30,
+    "edge_length_min_nm": 21.569378206032123,
+    "edge_length_mean_nm": 26.18529689596046,
+    "edge_length_max_nm": 35.17791226582508,
+    "lattice_type": "dna_honeycomb"
+  },
+  "annulus_mesh_4": {
+    "input_file": "annulus_mesh.hado",
+    "N per edge": 4,
+    "runtime": 4.156385665992275,
+    "num_nts": 9359,
+    "num_staples": 225,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 20,
+    "# edges": 30,
+    "edge_length_min_nm": 21.569378206032123,
+    "edge_length_mean_nm": 26.18529689596046,
+    "edge_length_max_nm": 35.17791226582508,
+    "lattice_type": "dna_honeycomb"
+  },
+  "annulus_mesh_6": {
+    "input_file": "annulus_mesh.hado",
+    "N per edge": 6,
+    "runtime": 5.9786828749929555,
+    "num_nts": 12927,
+    "num_staples": 302,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 20,
+    "# edges": 30,
+    "edge_length_min_nm": 21.569378206032123,
+    "edge_length_mean_nm": 26.18529689596046,
+    "edge_length_max_nm": 35.17791226582508,
+    "lattice_type": "dna_honeycomb"
+  },
+  "arrow_12": {
+    "input_file": "arrow.hado",
+    "N per edge": 12,
+    "runtime": 1.532404207988293,
+    "num_nts": 5104,
+    "num_staples": 127,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 4,
+    "# edges": 3,
+    "edge_length_min_nm": 50.698538134743096,
+    "edge_length_mean_nm": 51.234692089828734,
+    "edge_length_max_nm": 52.307,
+    "lattice_type": "dna_honeycomb"
+  },
+  "arrow_18": {
+    "input_file": "arrow.hado",
+    "N per edge": 18,
+    "runtime": 2.5971532089897664,
+    "num_nts": 7488,
+    "num_staples": 188,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 4,
+    "# edges": 3,
+    "edge_length_min_nm": 50.698538134743096,
+    "edge_length_mean_nm": 51.234692089828734,
+    "edge_length_max_nm": 52.307,
+    "lattice_type": "dna_honeycomb"
+  },
+  "arrow_30": {
+    "input_file": "arrow.hado",
+    "N per edge": 30,
+    "runtime": 4.896207375000813,
+    "num_nts": 11971,
+    "num_staples": 303,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 4,
+    "# edges": 3,
+    "edge_length_min_nm": 50.698538134743096,
+    "edge_length_mean_nm": 51.234692089828734,
+    "edge_length_max_nm": 52.307,
+    "lattice_type": "dna_honeycomb"
+  },
+  "asymmetric_triangle_2": {
+    "input_file": "asymmetric_triangle.hado",
+    "N per edge": 2,
+    "runtime": 0.22079658300208393,
+    "num_nts": 633,
+    "num_staples": 15,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 3,
+    "# edges": 3,
+    "edge_length_min_nm": 22.251227006374098,
+    "edge_length_mean_nm": 25.90088272898392,
+    "edge_length_max_nm": 29.668274999999998,
+    "lattice_type": "dna_honeycomb"
+  },
+  "asymmetric_triangle_3": {
+    "input_file": "asymmetric_triangle.hado",
+    "N per edge": 3,
+    "runtime": 0.4624456659948919,
+    "num_nts": 1003,
+    "num_staples": 25,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 3,
+    "# edges": 3,
+    "edge_length_min_nm": 22.251227006374098,
+    "edge_length_mean_nm": 25.90088272898392,
+    "edge_length_max_nm": 29.668274999999998,
+    "lattice_type": "dna_honeycomb"
+  },
+  "asymmetric_triangle_4": {
+    "input_file": "asymmetric_triangle.hado",
+    "N per edge": 4,
+    "runtime": 0.4844645420089364,
+    "num_nts": 1285,
+    "num_staples": 31,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 3,
+    "# edges": 3,
+    "edge_length_min_nm": 22.251227006374098,
+    "edge_length_mean_nm": 25.90088272898392,
+    "edge_length_max_nm": 29.668274999999998,
+    "lattice_type": "dna_honeycomb"
+  },
+  "asymmetric_triangle_6": {
+    "input_file": "asymmetric_triangle.hado",
+    "N per edge": 6,
+    "runtime": 0.0690684169967426,
+    "num_nts": null,
+    "num_staples": null,
+    "error": [
+      true,
+      "ERROR: Edge post-mitering is too short (35) compared to max threshold (38). Lengthen edge or reduce cross section size."
+    ],
+    "# vertices": 3,
+    "# edges": 3,
+    "edge_length_min_nm": 22.251227006374098,
+    "edge_length_mean_nm": 25.90088272898392,
+    "edge_length_max_nm": 29.668274999999998,
+    "lattice_type": "dna_honeycomb"
+  },
+  "bcc_12": {
+    "input_file": "bcc.hado",
+    "N per edge": 12,
+    "runtime": 2.562623709003674,
+    "num_nts": 7775,
+    "num_staples": 205,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 9,
+    "# edges": 8,
+    "edge_length_min_nm": 34.64101615137755,
+    "edge_length_mean_nm": 34.64101615137755,
+    "edge_length_max_nm": 34.64101615137755,
+    "lattice_type": "dna_honeycomb"
+  },
+  "bcc_18": {
+    "input_file": "bcc.hado",
+    "N per edge": 18,
+    "runtime": 3.9747534160123905,
+    "num_nts": 10152,
+    "num_staples": 262,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 9,
+    "# edges": 8,
+    "edge_length_min_nm": 34.64101615137755,
+    "edge_length_mean_nm": 34.64101615137755,
+    "edge_length_max_nm": 34.64101615137755,
+    "lattice_type": "dna_honeycomb"
+  },
+  "bcc_30": {
+    "input_file": "bcc.hado",
+    "N per edge": 30,
+    "runtime": 6.39704295800766,
+    "num_nts": 13268,
+    "num_staples": 364,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 9,
+    "# edges": 8,
+    "edge_length_min_nm": 34.64101615137755,
+    "edge_length_mean_nm": 34.64101615137755,
+    "edge_length_max_nm": 34.64101615137755,
+    "lattice_type": "dna_honeycomb"
+  },
+  "cube_2": {
+    "input_file": "cube.hado",
+    "N per edge": 2,
+    "runtime": 0.7191415840061381,
+    "num_nts": 2380,
+    "num_staples": 56,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 8,
+    "# edges": 12,
+    "edge_length_min_nm": 34.007616000000006,
+    "edge_length_mean_nm": 34.007616,
+    "edge_length_max_nm": 34.007616000000006,
+    "lattice_type": "dna_honeycomb"
+  },
+  "cube_3": {
+    "input_file": "cube.hado",
+    "N per edge": 3,
+    "runtime": 1.3669817920017522,
+    "num_nts": 4252,
+    "num_staples": 100,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 8,
+    "# edges": 12,
+    "edge_length_min_nm": 34.007616000000006,
+    "edge_length_mean_nm": 34.007616,
+    "edge_length_max_nm": 34.007616000000006,
+    "lattice_type": "dna_honeycomb"
+  },
+  "cube_4": {
+    "input_file": "cube.hado",
+    "N per edge": 4,
+    "runtime": 1.472441958001582,
+    "num_nts": 4727,
+    "num_staples": 113,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 8,
+    "# edges": 12,
+    "edge_length_min_nm": 34.007616000000006,
+    "edge_length_mean_nm": 34.007616,
+    "edge_length_max_nm": 34.007616000000006,
+    "lattice_type": "dna_honeycomb"
+  },
+  "cube_6": {
+    "input_file": "cube.hado",
+    "N per edge": 6,
+    "runtime": 2.401040832992294,
+    "num_nts": 6150,
+    "num_staples": 148,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 8,
+    "# edges": 12,
+    "edge_length_min_nm": 34.007616000000006,
+    "edge_length_mean_nm": 34.007616,
+    "edge_length_max_nm": 34.007616000000006,
+    "lattice_type": "dna_honeycomb"
+  },
+  "hexagonal_prism_2": {
+    "input_file": "hexagonal_prism.hado",
+    "N per edge": 2,
+    "runtime": 0.8666001249948749,
+    "num_nts": 2750,
+    "num_staples": 66,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 12,
+    "# edges": 18,
+    "edge_length_min_nm": 26.714236977533975,
+    "edge_length_mean_nm": 26.714353976499336,
+    "edge_length_max_nm": 26.71449988095635,
+    "lattice_type": "dna_honeycomb"
+  },
+  "hexagonal_prism_3": {
+    "input_file": "hexagonal_prism.hado",
+    "N per edge": 3,
+    "runtime": 1.789464000001317,
+    "num_nts": 5012,
+    "num_staples": 119,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 12,
+    "# edges": 18,
+    "edge_length_min_nm": 26.714236977533975,
+    "edge_length_mean_nm": 26.714353976499336,
+    "edge_length_max_nm": 26.71449988095635,
+    "lattice_type": "dna_honeycomb"
+  },
+  "hexagonal_prism_4": {
+    "input_file": "hexagonal_prism.hado",
+    "N per edge": 4,
+    "runtime": 1.8885145839885809,
+    "num_nts": 5474,
+    "num_staples": 132,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 12,
+    "# edges": 18,
+    "edge_length_min_nm": 26.714236977533975,
+    "edge_length_mean_nm": 26.714353976499336,
+    "edge_length_max_nm": 26.71449988095635,
+    "lattice_type": "dna_honeycomb"
+  },
+  "hexagonal_prism_6": {
+    "input_file": "hexagonal_prism.hado",
+    "N per edge": 6,
+    "runtime": 2.9103218340023886,
+    "num_nts": 7186,
+    "num_staples": 173,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 12,
+    "# edges": 18,
+    "edge_length_min_nm": 26.714236977533975,
+    "edge_length_mean_nm": 26.714353976499336,
+    "edge_length_max_nm": 26.71449988095635,
+    "lattice_type": "dna_honeycomb"
+  },
+  "icosahedron_2": {
+    "input_file": "icosahedron.hado",
+    "N per edge": 2,
+    "runtime": 2.0276810840005055,
+    "num_nts": 5666,
+    "num_staples": 137,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 12,
+    "# edges": 30,
+    "edge_length_min_nm": 36.57478607902731,
+    "edge_length_mean_nm": 36.60348958797976,
+    "edge_length_max_nm": 36.61673499847732,
+    "lattice_type": "dna_honeycomb"
+  },
+  "icosahedron_3": {
+    "input_file": "icosahedron.hado",
+    "N per edge": 3,
+    "runtime": 4.727917583004455,
+    "num_nts": 10021,
+    "num_staples": 239,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 12,
+    "# edges": 30,
+    "edge_length_min_nm": 36.57478607902731,
+    "edge_length_mean_nm": 36.60348958797976,
+    "edge_length_max_nm": 36.61673499847732,
+    "lattice_type": "dna_honeycomb"
+  },
+  "icosahedron_4": {
+    "input_file": "icosahedron.hado",
+    "N per edge": 4,
+    "runtime": 5.005594624992227,
+    "num_nts": 11035,
+    "num_staples": 269,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 12,
+    "# edges": 30,
+    "edge_length_min_nm": 36.57478607902731,
+    "edge_length_mean_nm": 36.60348958797976,
+    "edge_length_max_nm": 36.61673499847732,
+    "lattice_type": "dna_honeycomb"
+  },
+  "icosahedron_6": {
+    "input_file": "icosahedron.hado",
+    "N per edge": 6,
+    "runtime": 7.243486040999414,
+    "num_nts": 14503,
+    "num_staples": 343,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 12,
+    "# edges": 30,
+    "edge_length_min_nm": 36.57478607902731,
+    "edge_length_mean_nm": 36.60348958797976,
+    "edge_length_max_nm": 36.61673499847732,
+    "lattice_type": "dna_honeycomb"
+  },
+  "letter_a_12": {
+    "input_file": "letter_a.hado",
+    "N per edge": 12,
+    "runtime": 2.6759835830016527,
+    "num_nts": 7466,
+    "num_staples": 184,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 5,
+    "# edges": 5,
+    "edge_length_min_nm": 39.0,
+    "edge_length_mean_nm": 48.54587768922223,
+    "edge_length_max_nm": 61.6644143732834,
+    "lattice_type": "dna_honeycomb"
+  },
+  "letter_a_18": {
+    "input_file": "letter_a.hado",
+    "N per edge": 18,
+    "runtime": 4.764012749990798,
+    "num_nts": 11505,
+    "num_staples": 282,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 5,
+    "# edges": 5,
+    "edge_length_min_nm": 39.0,
+    "edge_length_mean_nm": 48.54587768922223,
+    "edge_length_max_nm": 61.6644143732834,
+    "lattice_type": "dna_honeycomb"
+  },
+  "letter_a_30": {
+    "input_file": "letter_a.hado",
+    "N per edge": 30,
+    "runtime": 0.6256089999951655,
+    "num_nts": null,
+    "num_staples": null,
+    "error": [
+      true,
+      "ERROR: Edge post-mitering is too short (33) compared to max threshold (38). Lengthen edge or reduce cross section size."
+    ],
+    "# vertices": 5,
+    "# edges": 5,
+    "edge_length_min_nm": 39.0,
+    "edge_length_mean_nm": 48.54587768922223,
+    "edge_length_max_nm": 61.6644143732834,
+    "lattice_type": "dna_honeycomb"
+  },
+  "letter_c_12": {
+    "input_file": "letter_c.hado",
+    "N per edge": 12,
+    "runtime": 3.8442391249991488,
+    "num_nts": 9990,
+    "num_staples": 239,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 4,
+    "# edges": 3,
+    "edge_length_min_nm": 100.0,
+    "edge_length_mean_nm": 100.0,
+    "edge_length_max_nm": 100.0,
+    "lattice_type": "dna_honeycomb"
+  },
+  "letter_c_18": {
+    "input_file": "letter_c.hado",
+    "N per edge": 18,
+    "runtime": 7.223710457998095,
+    "num_nts": 15568,
+    "num_staples": 378,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 4,
+    "# edges": 3,
+    "edge_length_min_nm": 100.0,
+    "edge_length_mean_nm": 100.0,
+    "edge_length_max_nm": 100.0,
+    "lattice_type": "dna_honeycomb"
+  },
+  "letter_c_30": {
+    "input_file": "letter_c.hado",
+    "N per edge": 30,
+    "runtime": 16.665832375001628,
+    "num_nts": 25478,
+    "num_staples": 613,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 4,
+    "# edges": 3,
+    "edge_length_min_nm": 100.0,
+    "edge_length_mean_nm": 100.0,
+    "edge_length_max_nm": 100.0,
+    "lattice_type": "dna_honeycomb"
+  },
+  "letter_f_12": {
+    "input_file": "letter_f.hado",
+    "N per edge": 12,
+    "runtime": 1.6307014170015464,
+    "num_nts": 5205,
+    "num_staples": 127,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 5,
+    "# edges": 4,
+    "edge_length_min_nm": 26.25,
+    "edge_length_mean_nm": 38.0625,
+    "edge_length_max_nm": 47.25,
+    "lattice_type": "dna_honeycomb"
+  },
+  "letter_f_18": {
+    "input_file": "letter_f.hado",
+    "N per edge": 18,
+    "runtime": 2.988319208001485,
+    "num_nts": 7960,
+    "num_staples": 200,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 5,
+    "# edges": 4,
+    "edge_length_min_nm": 26.25,
+    "edge_length_mean_nm": 38.0625,
+    "edge_length_max_nm": 47.25,
+    "lattice_type": "dna_honeycomb"
+  },
+  "letter_f_30": {
+    "input_file": "letter_f.hado",
+    "N per edge": 30,
+    "runtime": 0.42272087499441113,
+    "num_nts": null,
+    "num_staples": null,
+    "error": [
+      true,
+      "ERROR: Edge post-mitering is too short (37) compared to max threshold (38). Lengthen edge or reduce cross section size."
+    ],
+    "# vertices": 5,
+    "# edges": 4,
+    "edge_length_min_nm": 26.25,
+    "edge_length_mean_nm": 38.0625,
+    "edge_length_max_nm": 47.25,
+    "lattice_type": "dna_honeycomb"
+  },
+  "letter_g_12": {
+    "input_file": "letter_g.hado",
+    "N per edge": 12,
+    "runtime": 5.0692066669871565,
+    "num_nts": 12039,
+    "num_staples": 291,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 7,
+    "# edges": 6,
+    "edge_length_min_nm": 28.599999999999998,
+    "edge_length_mean_nm": 59.583333333333336,
+    "edge_length_max_nm": 85.8,
+    "lattice_type": "dna_honeycomb"
+  },
+  "letter_g_18": {
+    "input_file": "letter_g.hado",
+    "N per edge": 18,
+    "runtime": 10.783056624990422,
+    "num_nts": 19005,
+    "num_staples": 466,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 7,
+    "# edges": 6,
+    "edge_length_min_nm": 28.599999999999998,
+    "edge_length_mean_nm": 59.583333333333336,
+    "edge_length_max_nm": 85.8,
+    "lattice_type": "dna_honeycomb"
+  },
+  "letter_g_30": {
+    "input_file": "letter_g.hado",
+    "N per edge": 30,
+    "runtime": 23.463405957998475,
+    "num_nts": 30445,
+    "num_staples": 752,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 7,
+    "# edges": 6,
+    "edge_length_min_nm": 28.599999999999998,
+    "edge_length_mean_nm": 59.583333333333336,
+    "edge_length_max_nm": 85.8,
+    "lattice_type": "dna_honeycomb"
+  },
+  "letter_m_12": {
+    "input_file": "letter_m.hado",
+    "N per edge": 12,
+    "runtime": 1.8968315420061117,
+    "num_nts": 5571,
+    "num_staples": 139,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 5,
+    "# edges": 4,
+    "edge_length_min_nm": 35.35533905932738,
+    "edge_length_mean_nm": 42.67766952966369,
+    "edge_length_max_nm": 50.0,
+    "lattice_type": "dna_honeycomb"
+  },
+  "letter_m_18": {
+    "input_file": "letter_m.hado",
+    "N per edge": 18,
+    "runtime": 3.885911333010881,
+    "num_nts": 9361,
+    "num_staples": 232,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 5,
+    "# edges": 4,
+    "edge_length_min_nm": 35.35533905932738,
+    "edge_length_mean_nm": 42.67766952966369,
+    "edge_length_max_nm": 50.0,
+    "lattice_type": "dna_honeycomb"
+  },
+  "letter_m_30": {
+    "input_file": "letter_m.hado",
+    "N per edge": 30,
+    "runtime": 8.551512333011487,
+    "num_nts": 15550,
+    "num_staples": 385,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 5,
+    "# edges": 4,
+    "edge_length_min_nm": 35.35533905932738,
+    "edge_length_mean_nm": 42.67766952966369,
+    "edge_length_max_nm": 50.0,
+    "lattice_type": "dna_honeycomb"
+  },
+  "letter_n_12": {
+    "input_file": "letter_n.hado",
+    "N per edge": 12,
+    "runtime": 2.5129857499996433,
+    "num_nts": 6420,
+    "num_staples": 152,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 4,
+    "# edges": 3,
+    "edge_length_min_nm": 58.00000000000001,
+    "edge_length_mean_nm": 63.425413718073685,
+    "edge_length_max_nm": 74.27624115422105,
+    "lattice_type": "dna_honeycomb"
+  },
+  "letter_n_18": {
+    "input_file": "letter_n.hado",
+    "N per edge": 18,
+    "runtime": 4.355377667001449,
+    "num_nts": 10797,
+    "num_staples": 259,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 4,
+    "# edges": 3,
+    "edge_length_min_nm": 58.00000000000001,
+    "edge_length_mean_nm": 63.425413718073685,
+    "edge_length_max_nm": 74.27624115422105,
+    "lattice_type": "dna_honeycomb"
+  },
+  "letter_n_30": {
+    "input_file": "letter_n.hado",
+    "N per edge": 30,
+    "runtime": 9.260712916002376,
+    "num_nts": 17571,
+    "num_staples": 428,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 4,
+    "# edges": 3,
+    "edge_length_min_nm": 58.00000000000001,
+    "edge_length_mean_nm": 63.425413718073685,
+    "edge_length_max_nm": 74.27624115422105,
+    "lattice_type": "dna_honeycomb"
+  },
+  "letter_o_2": {
+    "input_file": "letter_o.hado",
+    "N per edge": 2,
+    "runtime": 0.348413082989282,
+    "num_nts": 1420,
+    "num_staples": 34,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 4,
+    "# edges": 4,
+    "edge_length_min_nm": 38.400000000000006,
+    "edge_length_mean_nm": 48.0,
+    "edge_length_max_nm": 57.599999999999994,
+    "lattice_type": "dna_honeycomb"
+  },
+  "letter_o_3": {
+    "input_file": "letter_o.hado",
+    "N per edge": 3,
+    "runtime": 0.9044773339992389,
+    "num_nts": 2154,
+    "num_staples": 51,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 4,
+    "# edges": 4,
+    "edge_length_min_nm": 38.400000000000006,
+    "edge_length_mean_nm": 48.0,
+    "edge_length_max_nm": 57.599999999999994,
+    "lattice_type": "dna_honeycomb"
+  },
+  "letter_o_4": {
+    "input_file": "letter_o.hado",
+    "N per edge": 4,
+    "runtime": 0.8568477079970762,
+    "num_nts": 2840,
+    "num_staples": 68,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 4,
+    "# edges": 4,
+    "edge_length_min_nm": 38.400000000000006,
+    "edge_length_mean_nm": 48.0,
+    "edge_length_max_nm": 57.599999999999994,
+    "lattice_type": "dna_honeycomb"
+  },
+  "letter_o_6": {
+    "input_file": "letter_o.hado",
+    "N per edge": 6,
+    "runtime": 1.3833088329993188,
+    "num_nts": 3864,
+    "num_staples": 93,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 4,
+    "# edges": 4,
+    "edge_length_min_nm": 38.400000000000006,
+    "edge_length_mean_nm": 48.0,
+    "edge_length_max_nm": 57.599999999999994,
+    "lattice_type": "dna_honeycomb"
+  },
+  "letter_t_12": {
+    "input_file": "letter_t.hado",
+    "N per edge": 12,
+    "runtime": 1.313768916996196,
+    "num_nts": 4123,
+    "num_staples": 106,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 4,
+    "# edges": 3,
+    "edge_length_min_nm": 30.0,
+    "edge_length_mean_nm": 40.0,
+    "edge_length_max_nm": 60.0,
+    "lattice_type": "dna_honeycomb"
+  },
+  "letter_t_18": {
+    "input_file": "letter_t.hado",
+    "N per edge": 18,
+    "runtime": 1.9252305830013938,
+    "num_nts": 6254,
+    "num_staples": 158,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 4,
+    "# edges": 3,
+    "edge_length_min_nm": 30.0,
+    "edge_length_mean_nm": 40.0,
+    "edge_length_max_nm": 60.0,
+    "lattice_type": "dna_honeycomb"
+  },
+  "letter_t_30": {
+    "input_file": "letter_t.hado",
+    "N per edge": 30,
+    "runtime": 4.0182923339889385,
+    "num_nts": 9861,
+    "num_staples": 254,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 4,
+    "# edges": 3,
+    "edge_length_min_nm": 30.0,
+    "edge_length_mean_nm": 40.0,
+    "edge_length_max_nm": 60.0,
+    "lattice_type": "dna_honeycomb"
+  },
+  "letter_u_12": {
+    "input_file": "letter_u.hado",
+    "N per edge": 12,
+    "runtime": 3.8900288750010077,
+    "num_nts": 9990,
+    "num_staples": 239,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 4,
+    "# edges": 3,
+    "edge_length_min_nm": 100.0,
+    "edge_length_mean_nm": 100.0,
+    "edge_length_max_nm": 100.0,
+    "lattice_type": "dna_honeycomb"
+  },
+  "letter_u_18": {
+    "input_file": "letter_u.hado",
+    "N per edge": 18,
+    "runtime": 7.646406957996078,
+    "num_nts": 15568,
+    "num_staples": 375,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 4,
+    "# edges": 3,
+    "edge_length_min_nm": 100.0,
+    "edge_length_mean_nm": 100.0,
+    "edge_length_max_nm": 100.0,
+    "lattice_type": "dna_honeycomb"
+  },
+  "letter_u_30": {
+    "input_file": "letter_u.hado",
+    "N per edge": 30,
+    "runtime": 16.529523499993957,
+    "num_nts": 25478,
+    "num_staples": 617,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 4,
+    "# edges": 3,
+    "edge_length_min_nm": 100.0,
+    "edge_length_mean_nm": 100.0,
+    "edge_length_max_nm": 100.0,
+    "lattice_type": "dna_honeycomb"
+  },
+  "letter_v_12": {
+    "input_file": "letter_v.hado",
+    "N per edge": 12,
+    "runtime": 1.1520348339981865,
+    "num_nts": 3370,
+    "num_staples": 84,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 3,
+    "# edges": 2,
+    "edge_length_min_nm": 55.90169943749474,
+    "edge_length_mean_nm": 55.90169943749474,
+    "edge_length_max_nm": 55.90169943749474,
+    "lattice_type": "dna_honeycomb"
+  },
+  "letter_v_18": {
+    "input_file": "letter_v.hado",
+    "N per edge": 18,
+    "runtime": 1.475015332995099,
+    "num_nts": 5520,
+    "num_staples": 141,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 3,
+    "# edges": 2,
+    "edge_length_min_nm": 55.90169943749474,
+    "edge_length_mean_nm": 55.90169943749474,
+    "edge_length_max_nm": 55.90169943749474,
+    "lattice_type": "dna_honeycomb"
+  },
+  "letter_v_30": {
+    "input_file": "letter_v.hado",
+    "N per edge": 30,
+    "runtime": 3.3287627920071827,
+    "num_nts": 8736,
+    "num_staples": 218,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 3,
+    "# edges": 2,
+    "edge_length_min_nm": 55.90169943749474,
+    "edge_length_mean_nm": 55.90169943749474,
+    "edge_length_max_nm": 55.90169943749474,
+    "lattice_type": "dna_honeycomb"
+  },
+  "letter_x_12": {
+    "input_file": "letter_x.hado",
+    "N per edge": 12,
+    "runtime": 1.7322822080022888,
+    "num_nts": 5130,
+    "num_staples": 132,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 5,
+    "# edges": 4,
+    "edge_length_min_nm": 44.721359549995796,
+    "edge_length_mean_nm": 44.721359549995796,
+    "edge_length_max_nm": 44.721359549995796,
+    "lattice_type": "dna_honeycomb"
+  },
+  "letter_x_18": {
+    "input_file": "letter_x.hado",
+    "N per edge": 18,
+    "runtime": 2.9682650410104543,
+    "num_nts": 8497,
+    "num_staples": 214,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 5,
+    "# edges": 4,
+    "edge_length_min_nm": 44.721359549995796,
+    "edge_length_mean_nm": 44.721359549995796,
+    "edge_length_max_nm": 44.721359549995796,
+    "lattice_type": "dna_honeycomb"
+  },
+  "letter_x_30": {
+    "input_file": "letter_x.hado",
+    "N per edge": 30,
+    "runtime": 5.564145124997594,
+    "num_nts": 12562,
+    "num_staples": 325,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 5,
+    "# edges": 4,
+    "edge_length_min_nm": 44.721359549995796,
+    "edge_length_mean_nm": 44.721359549995796,
+    "edge_length_max_nm": 44.721359549995796,
+    "lattice_type": "dna_honeycomb"
+  },
+  "nested_cube_2": {
+    "input_file": "nested_cube.hado",
+    "N per edge": 2,
+    "runtime": 2.2179476250021253,
+    "num_nts": 6397,
+    "num_staples": 153,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 16,
+    "# edges": 32,
+    "edge_length_min_nm": 19.89909871545694,
+    "edge_length_mean_nm": 30.824462178864238,
+    "edge_length_max_nm": 45.955000000000005,
+    "lattice_type": "dna_honeycomb"
+  },
+  "nested_cube_3": {
+    "input_file": "nested_cube.hado",
+    "N per edge": 3,
+    "runtime": 4.328719375000219,
+    "num_nts": 9651,
+    "num_staples": 224,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 16,
+    "# edges": 32,
+    "edge_length_min_nm": 19.89909871545694,
+    "edge_length_mean_nm": 30.824462178864238,
+    "edge_length_max_nm": 45.955000000000005,
+    "lattice_type": "dna_honeycomb"
+  },
+  "nested_cube_4": {
+    "input_file": "nested_cube.hado",
+    "N per edge": 4,
+    "runtime": 0.5356124170066323,
+    "num_nts": null,
+    "num_staples": null,
+    "error": [
+      true,
+      "ERROR: Edge post-mitering is too short (33) compared to max threshold (38). Lengthen edge or reduce cross section size."
+    ],
+    "# vertices": 16,
+    "# edges": 32,
+    "edge_length_min_nm": 19.89909871545694,
+    "edge_length_mean_nm": 30.824462178864238,
+    "edge_length_max_nm": 45.955000000000005,
+    "lattice_type": "dna_honeycomb"
+  },
+  "nested_cube_6": {
+    "input_file": "nested_cube.hado",
+    "N per edge": 6,
+    "runtime": 8.391961000001174,
+    "num_nts": 16043,
+    "num_staples": 379,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 16,
+    "# edges": 32,
+    "edge_length_min_nm": 19.89909871545694,
+    "edge_length_mean_nm": 30.824462178864238,
+    "edge_length_max_nm": 45.955000000000005,
+    "lattice_type": "dna_honeycomb"
+  },
+  "octahedron_2": {
+    "input_file": "octahedron.hado",
+    "N per edge": 2,
+    "runtime": 0.7617878750024829,
+    "num_nts": 3087,
+    "num_staples": 72,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 6,
+    "# edges": 12,
+    "edge_length_min_nm": 45.82051942088829,
+    "edge_length_mean_nm": 45.82051942088828,
+    "edge_length_max_nm": 45.82051942088829,
+    "lattice_type": "dna_honeycomb"
+  },
+  "octahedron_3": {
+    "input_file": "octahedron.hado",
+    "N per edge": 3,
+    "runtime": 1.988736750005046,
+    "num_nts": 4817,
+    "num_staples": 113,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 6,
+    "# edges": 12,
+    "edge_length_min_nm": 45.82051942088829,
+    "edge_length_mean_nm": 45.82051942088828,
+    "edge_length_max_nm": 45.82051942088829,
+    "lattice_type": "dna_honeycomb"
+  },
+  "octahedron_4": {
+    "input_file": "octahedron.hado",
+    "N per edge": 4,
+    "runtime": 2.2477224159956677,
+    "num_nts": 5978,
+    "num_staples": 143,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 6,
+    "# edges": 12,
+    "edge_length_min_nm": 45.82051942088829,
+    "edge_length_mean_nm": 45.82051942088828,
+    "edge_length_max_nm": 45.82051942088829,
+    "lattice_type": "dna_honeycomb"
+  },
+  "octahedron_6": {
+    "input_file": "octahedron.hado",
+    "N per edge": 6,
+    "runtime": 2.954187000010279,
+    "num_nts": 7762,
+    "num_staples": 181,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 6,
+    "# edges": 12,
+    "edge_length_min_nm": 45.82051942088829,
+    "edge_length_mean_nm": 45.82051942088828,
+    "edge_length_max_nm": 45.82051942088829,
+    "lattice_type": "dna_honeycomb"
+  },
+  "octet_truss_2": {
+    "input_file": "octet_truss.hado",
+    "N per edge": 2,
+    "runtime": 5.640527583003859,
+    "num_nts": 11751,
+    "num_staples": 282,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 14,
+    "# edges": 36,
+    "edge_length_min_nm": 53.033008588991066,
+    "edge_length_mean_nm": 53.03300858899107,
+    "edge_length_max_nm": 53.033008588991066,
+    "lattice_type": "dna_honeycomb"
+  },
+  "octet_truss_3": {
+    "input_file": "octet_truss.hado",
+    "N per edge": 3,
+    "runtime": 11.557023207991733,
+    "num_nts": 18491,
+    "num_staples": 439,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 14,
+    "# edges": 36,
+    "edge_length_min_nm": 53.033008588991066,
+    "edge_length_mean_nm": 53.03300858899107,
+    "edge_length_max_nm": 53.033008588991066,
+    "lattice_type": "dna_honeycomb"
+  },
+  "octet_truss_4": {
+    "input_file": "octet_truss.hado",
+    "N per edge": 4,
+    "runtime": 17.80035020801006,
+    "num_nts": 21880,
+    "num_staples": 524,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 14,
+    "# edges": 36,
+    "edge_length_min_nm": 53.033008588991066,
+    "edge_length_mean_nm": 53.03300858899107,
+    "edge_length_max_nm": 53.033008588991066,
+    "lattice_type": "dna_honeycomb"
+  },
+  "octet_truss_6": {
+    "input_file": "octet_truss.hado",
+    "N per edge": 6,
+    "runtime": 22.4729378750053,
+    "num_nts": 29322,
+    "num_staples": 696,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 14,
+    "# edges": 36,
+    "edge_length_min_nm": 53.033008588991066,
+    "edge_length_mean_nm": 53.03300858899107,
+    "edge_length_max_nm": 53.033008588991066,
+    "lattice_type": "dna_honeycomb"
+  },
+  "one_way_12": {
+    "input_file": "one_way.hado",
+    "N per edge": 12,
+    "runtime": 1.4261564589978661,
+    "num_nts": 4821,
+    "num_staples": 122,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 6,
+    "# edges": 5,
+    "edge_length_min_nm": 18.0,
+    "edge_length_mean_nm": 29.528848887504495,
+    "edge_length_max_nm": 33.645207682521445,
+    "lattice_type": "dna_honeycomb"
+  },
+  "one_way_18": {
+    "input_file": "one_way.hado",
+    "N per edge": 18,
+    "runtime": 2.8992118330061203,
+    "num_nts": 7034,
+    "num_staples": 182,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 6,
+    "# edges": 5,
+    "edge_length_min_nm": 18.0,
+    "edge_length_mean_nm": 29.528848887504495,
+    "edge_length_max_nm": 33.645207682521445,
+    "lattice_type": "dna_honeycomb"
+  },
+  "one_way_30": {
+    "input_file": "one_way.hado",
+    "N per edge": 30,
+    "runtime": 4.6183809579961235,
+    "num_nts": 10658,
+    "num_staples": 275,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 6,
+    "# edges": 5,
+    "edge_length_min_nm": 18.0,
+    "edge_length_mean_nm": 29.528848887504495,
+    "edge_length_max_nm": 33.645207682521445,
+    "lattice_type": "dna_honeycomb"
+  },
+  "pentagonal_bipyramid_2": {
+    "input_file": "pentagonal_bipyramid.hado",
+    "N per edge": 2,
+    "runtime": 0.9465934170002583,
+    "num_nts": 3738,
+    "num_staples": 90,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 7,
+    "# edges": 15,
+    "edge_length_min_nm": 44.8466410577197,
+    "edge_length_mean_nm": 44.85041420462164,
+    "edge_length_max_nm": 44.852717827652306,
+    "lattice_type": "dna_honeycomb"
+  },
+  "pentagonal_bipyramid_3": {
+    "input_file": "pentagonal_bipyramid.hado",
+    "N per edge": 3,
+    "runtime": 2.5112534170039,
+    "num_nts": 6084,
+    "num_staples": 147,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 7,
+    "# edges": 15,
+    "edge_length_min_nm": 44.8466410577197,
+    "edge_length_mean_nm": 44.85041420462164,
+    "edge_length_max_nm": 44.852717827652306,
+    "lattice_type": "dna_honeycomb"
+  },
+  "pentagonal_bipyramid_4": {
+    "input_file": "pentagonal_bipyramid.hado",
+    "N per edge": 4,
+    "runtime": 3.1339398749987595,
+    "num_nts": 7280,
+    "num_staples": 173,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 7,
+    "# edges": 15,
+    "edge_length_min_nm": 44.8466410577197,
+    "edge_length_mean_nm": 44.85041420462164,
+    "edge_length_max_nm": 44.852717827652306,
+    "lattice_type": "dna_honeycomb"
+  },
+  "pentagonal_bipyramid_6": {
+    "input_file": "pentagonal_bipyramid.hado",
+    "N per edge": 6,
+    "runtime": 4.147485458001029,
+    "num_nts": 9664,
+    "num_staples": 235,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 7,
+    "# edges": 15,
+    "edge_length_min_nm": 44.8466410577197,
+    "edge_length_mean_nm": 44.85041420462164,
+    "edge_length_max_nm": 44.852717827652306,
+    "lattice_type": "dna_honeycomb"
+  },
+  "plus_sign_12": {
+    "input_file": "plus_sign.hado",
+    "N per edge": 12,
+    "runtime": 1.692075458006002,
+    "num_nts": 5356,
+    "num_staples": 135,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 5,
+    "# edges": 4,
+    "edge_length_min_nm": 42.0,
+    "edge_length_mean_nm": 42.0,
+    "edge_length_max_nm": 42.0,
+    "lattice_type": "dna_honeycomb"
+  },
+  "plus_sign_18": {
+    "input_file": "plus_sign.hado",
+    "N per edge": 18,
+    "runtime": 2.4800220830074977,
+    "num_nts": 7624,
+    "num_staples": 192,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 5,
+    "# edges": 4,
+    "edge_length_min_nm": 42.0,
+    "edge_length_mean_nm": 42.0,
+    "edge_length_max_nm": 42.0,
+    "lattice_type": "dna_honeycomb"
+  },
+  "plus_sign_30": {
+    "input_file": "plus_sign.hado",
+    "N per edge": 30,
+    "runtime": 5.067944125010399,
+    "num_nts": 11564,
+    "num_staples": 300,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 5,
+    "# edges": 4,
+    "edge_length_min_nm": 42.0,
+    "edge_length_mean_nm": 42.0,
+    "edge_length_max_nm": 42.0,
+    "lattice_type": "dna_honeycomb"
+  },
+  "square_2": {
+    "input_file": "square.hado",
+    "N per edge": 2,
+    "runtime": 0.32790829200530425,
+    "num_nts": 1274,
+    "num_staples": 31,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 4,
+    "# edges": 4,
+    "edge_length_min_nm": 50.36625000000001,
+    "edge_length_mean_nm": 50.3712,
+    "edge_length_max_nm": 50.37614999999999,
+    "lattice_type": "dna_honeycomb"
+  },
+  "square_3": {
+    "input_file": "square.hado",
+    "N per edge": 3,
+    "runtime": 0.860009625001112,
+    "num_nts": 1988,
+    "num_staples": 48,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 4,
+    "# edges": 4,
+    "edge_length_min_nm": 50.36625000000001,
+    "edge_length_mean_nm": 50.3712,
+    "edge_length_max_nm": 50.37614999999999,
+    "lattice_type": "dna_honeycomb"
+  },
+  "square_4": {
+    "input_file": "square.hado",
+    "N per edge": 4,
+    "runtime": 0.6277835420041811,
+    "num_nts": 2610,
+    "num_staples": 62,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 4,
+    "# edges": 4,
+    "edge_length_min_nm": 50.36625000000001,
+    "edge_length_mean_nm": 50.3712,
+    "edge_length_max_nm": 50.37614999999999,
+    "lattice_type": "dna_honeycomb"
+  },
+  "square_6": {
+    "input_file": "square.hado",
+    "N per edge": 6,
+    "runtime": 1.4567662920017028,
+    "num_nts": 3416,
+    "num_staples": 82,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 4,
+    "# edges": 4,
+    "edge_length_min_nm": 50.36625000000001,
+    "edge_length_mean_nm": 50.3712,
+    "edge_length_max_nm": 50.37614999999999,
+    "lattice_type": "dna_honeycomb"
+  },
+  "square_mesh_2": {
+    "input_file": "square_mesh.hado",
+    "N per edge": 2,
+    "runtime": 6.5553954590141075,
+    "num_nts": 12428,
+    "num_staples": 295,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 25,
+    "# edges": 56,
+    "edge_length_min_nm": 31.923,
+    "edge_length_mean_nm": 35.70098272903895,
+    "edge_length_max_nm": 45.14593955163631,
+    "lattice_type": "dna_honeycomb"
+  },
+  "square_mesh_3": {
+    "input_file": "square_mesh.hado",
+    "N per edge": 3,
+    "runtime": 12.01784154199413,
+    "num_nts": 18946,
+    "num_staples": 453,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 25,
+    "# edges": 56,
+    "edge_length_min_nm": 31.923,
+    "edge_length_mean_nm": 35.70098272903895,
+    "edge_length_max_nm": 45.14593955163631,
+    "lattice_type": "dna_honeycomb"
+  },
+  "square_mesh_4": {
+    "input_file": "square_mesh.hado",
+    "N per edge": 4,
+    "runtime": 17.133413249990554,
+    "num_nts": 22791,
+    "num_staples": 546,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 25,
+    "# edges": 56,
+    "edge_length_min_nm": 31.923,
+    "edge_length_mean_nm": 35.70098272903895,
+    "edge_length_max_nm": 45.14593955163631,
+    "lattice_type": "dna_honeycomb"
+  },
+  "square_mesh_6": {
+    "input_file": "square_mesh.hado",
+    "N per edge": 6,
+    "runtime": 28.1856212910061,
+    "num_nts": 32339,
+    "num_staples": 788,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 25,
+    "# edges": 56,
+    "edge_length_min_nm": 31.923,
+    "edge_length_mean_nm": 35.70098272903895,
+    "edge_length_max_nm": 45.14593955163631,
+    "lattice_type": "dna_honeycomb"
+  },
+  "star_mesh_2": {
+    "input_file": "star_mesh.hado",
+    "N per edge": 2,
+    "runtime": 1.3529634159931447,
+    "num_nts": 3341,
+    "num_staples": 79,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 13,
+    "# edges": 18,
+    "edge_length_min_nm": 30.965170981464315,
+    "edge_length_mean_nm": 30.9750637130485,
+    "edge_length_max_nm": 30.99483873200001,
+    "lattice_type": "dna_honeycomb"
+  },
+  "star_mesh_3": {
+    "input_file": "star_mesh.hado",
+    "N per edge": 3,
+    "runtime": 2.4211495829949854,
+    "num_nts": 5675,
+    "num_staples": 136,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 13,
+    "# edges": 18,
+    "edge_length_min_nm": 30.965170981464315,
+    "edge_length_mean_nm": 30.9750637130485,
+    "edge_length_max_nm": 30.99483873200001,
+    "lattice_type": "dna_honeycomb"
+  },
+  "star_mesh_4": {
+    "input_file": "star_mesh.hado",
+    "N per edge": 4,
+    "runtime": 2.7142313749936875,
+    "num_nts": 6603,
+    "num_staples": 156,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 13,
+    "# edges": 18,
+    "edge_length_min_nm": 30.965170981464315,
+    "edge_length_mean_nm": 30.9750637130485,
+    "edge_length_max_nm": 30.99483873200001,
+    "lattice_type": "dna_honeycomb"
+  },
+  "star_mesh_6": {
+    "input_file": "star_mesh.hado",
+    "N per edge": 6,
+    "runtime": 3.5647214999917196,
+    "num_nts": 8294,
+    "num_staples": 198,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 13,
+    "# edges": 18,
+    "edge_length_min_nm": 30.965170981464315,
+    "edge_length_mean_nm": 30.9750637130485,
+    "edge_length_max_nm": 30.99483873200001,
+    "lattice_type": "dna_honeycomb"
+  },
+  "tetrahedron_2": {
+    "input_file": "tetrahedron.hado",
+    "N per edge": 2,
+    "runtime": 0.3768984579946846,
+    "num_nts": 1431,
+    "num_staples": 34,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 4,
+    "# edges": 6,
+    "edge_length_min_nm": 38.81247555813093,
+    "edge_length_mean_nm": 38.81248476301084,
+    "edge_length_max_nm": 38.8125,
+    "lattice_type": "dna_honeycomb"
+  },
+  "tetrahedron_3": {
+    "input_file": "tetrahedron.hado",
+    "N per edge": 3,
+    "runtime": 0.9122919579967856,
+    "num_nts": 2534,
+    "num_staples": 60,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 4,
+    "# edges": 6,
+    "edge_length_min_nm": 38.81247555813093,
+    "edge_length_mean_nm": 38.81248476301084,
+    "edge_length_max_nm": 38.8125,
+    "lattice_type": "dna_honeycomb"
+  },
+  "tetrahedron_4": {
+    "input_file": "tetrahedron.hado",
+    "N per edge": 4,
+    "runtime": 0.7108199999929639,
+    "num_nts": 2817,
+    "num_staples": 68,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 4,
+    "# edges": 6,
+    "edge_length_min_nm": 38.81247555813093,
+    "edge_length_mean_nm": 38.81248476301084,
+    "edge_length_max_nm": 38.8125,
+    "lattice_type": "dna_honeycomb"
+  },
+  "tetrahedron_6": {
+    "input_file": "tetrahedron.hado",
+    "N per edge": 6,
+    "runtime": 1.4345589579897933,
+    "num_nts": 3327,
+    "num_staples": 81,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 4,
+    "# edges": 6,
+    "edge_length_min_nm": 38.81247555813093,
+    "edge_length_mean_nm": 38.81248476301084,
+    "edge_length_max_nm": 38.8125,
+    "lattice_type": "dna_honeycomb"
+  },
+  "tetrapod_12": {
+    "input_file": "tetrapod.hado",
+    "N per edge": 12,
+    "runtime": 1.4009833750023972,
+    "num_nts": 4513,
+    "num_staples": 116,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 5,
+    "# edges": 4,
+    "edge_length_min_nm": 34.64101615137755,
+    "edge_length_mean_nm": 34.64101615137755,
+    "edge_length_max_nm": 34.64101615137755,
+    "lattice_type": "dna_honeycomb"
+  },
+  "tetrapod_18": {
+    "input_file": "tetrapod.hado",
+    "N per edge": 18,
+    "runtime": 1.8897692919999827,
+    "num_nts": 6156,
+    "num_staples": 160,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 5,
+    "# edges": 4,
+    "edge_length_min_nm": 34.64101615137755,
+    "edge_length_mean_nm": 34.64101615137755,
+    "edge_length_max_nm": 34.64101615137755,
+    "lattice_type": "dna_honeycomb"
+  },
+  "tetrapod_30": {
+    "input_file": "tetrapod.hado",
+    "N per edge": 30,
+    "runtime": 3.8508337079983903,
+    "num_nts": 9376,
+    "num_staples": 247,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 5,
+    "# edges": 4,
+    "edge_length_min_nm": 34.64101615137755,
+    "edge_length_mean_nm": 34.64101615137755,
+    "edge_length_max_nm": 34.64101615137755,
+    "lattice_type": "dna_honeycomb"
+  },
+  "triakis_octahedron_2": {
+    "input_file": "triakis_octahedron.hado",
+    "N per edge": 2,
+    "runtime": 3.3777202499913983,
+    "num_nts": 6297,
+    "num_staples": 150,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 14,
+    "# edges": 36,
+    "edge_length_min_nm": 22.494191063232346,
+    "edge_length_mean_nm": 27.796136117205638,
+    "edge_length_max_nm": 38.40001111104319,
+    "lattice_type": "dna_honeycomb"
+  },
+  "triakis_octahedron_3": {
+    "input_file": "triakis_octahedron.hado",
+    "N per edge": 3,
+    "runtime": 5.07655454199994,
+    "num_nts": 10095,
+    "num_staples": 241,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 14,
+    "# edges": 36,
+    "edge_length_min_nm": 22.494191063232346,
+    "edge_length_mean_nm": 27.796136117205638,
+    "edge_length_max_nm": 38.40001111104319,
+    "lattice_type": "dna_honeycomb"
+  },
+  "triakis_octahedron_4": {
+    "input_file": "triakis_octahedron.hado",
+    "N per edge": 4,
+    "runtime": 0.6462854999990668,
+    "num_nts": null,
+    "num_staples": null,
+    "error": [
+      true,
+      "ERROR: Edge post-mitering is too short (31) compared to max threshold (38). Lengthen edge or reduce cross section size."
+    ],
+    "# vertices": 14,
+    "# edges": 36,
+    "edge_length_min_nm": 22.494191063232346,
+    "edge_length_mean_nm": 27.796136117205638,
+    "edge_length_max_nm": 38.40001111104319,
+    "lattice_type": "dna_honeycomb"
+  },
+  "triakis_octahedron_6": {
+    "input_file": "triakis_octahedron.hado",
+    "N per edge": 6,
+    "runtime": 0.857088417003979,
+    "num_nts": null,
+    "num_staples": null,
+    "error": [
+      true,
+      "ERROR: Edge post-mitering is too short (36) compared to max threshold (38). Lengthen edge or reduce cross section size."
+    ],
+    "# vertices": 14,
+    "# edges": 36,
+    "edge_length_min_nm": 22.494191063232346,
+    "edge_length_mean_nm": 27.796136117205638,
+    "edge_length_max_nm": 38.40001111104319,
+    "lattice_type": "dna_honeycomb"
+  },
+  "triangle_2": {
+    "input_file": "triangle.hado",
+    "N per edge": 2,
+    "runtime": 0.25937362501281314,
+    "num_nts": 948,
+    "num_staples": 23,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 3,
+    "# edges": 3,
+    "edge_length_min_nm": 46.9502124,
+    "edge_length_mean_nm": 46.95187531543767,
+    "edge_length_max_nm": 46.952706773156514,
+    "lattice_type": "dna_honeycomb"
+  },
+  "triangle_3": {
+    "input_file": "triangle.hado",
+    "N per edge": 3,
+    "runtime": 0.7120307500008494,
+    "num_nts": 1454,
+    "num_staples": 34,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 3,
+    "# edges": 3,
+    "edge_length_min_nm": 46.9502124,
+    "edge_length_mean_nm": 46.95187531543767,
+    "edge_length_max_nm": 46.952706773156514,
+    "lattice_type": "dna_honeycomb"
+  },
+  "triangle_4": {
+    "input_file": "triangle.hado",
+    "N per edge": 4,
+    "runtime": 0.5012783749989467,
+    "num_nts": 1929,
+    "num_staples": 45,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 3,
+    "# edges": 3,
+    "edge_length_min_nm": 46.9502124,
+    "edge_length_mean_nm": 46.95187531543767,
+    "edge_length_max_nm": 46.952706773156514,
+    "lattice_type": "dna_honeycomb"
+  },
+  "triangle_6": {
+    "input_file": "triangle.hado",
+    "N per edge": 6,
+    "runtime": 0.6653549580078106,
+    "num_nts": 2322,
+    "num_staples": 55,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 3,
+    "# edges": 3,
+    "edge_length_min_nm": 46.9502124,
+    "edge_length_mean_nm": 46.95187531543767,
+    "edge_length_max_nm": 46.952706773156514,
+    "lattice_type": "dna_honeycomb"
+  },
+  "triangle_mesh_2": {
+    "input_file": "triangle_mesh.hado",
+    "N per edge": 2,
+    "runtime": 0.8737809580052271,
+    "num_nts": 1702,
+    "num_staples": 40,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 6,
+    "# edges": 9,
+    "edge_length_min_nm": 30.503671310662856,
+    "edge_length_mean_nm": 30.503893694533524,
+    "edge_length_max_nm": 30.504338462274855,
+    "lattice_type": "dna_honeycomb"
+  },
+  "triangle_mesh_3": {
+    "input_file": "triangle_mesh.hado",
+    "N per edge": 3,
+    "runtime": 1.276125582997338,
+    "num_nts": 2708,
+    "num_staples": 64,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 6,
+    "# edges": 9,
+    "edge_length_min_nm": 30.503671310662856,
+    "edge_length_mean_nm": 30.503893694533524,
+    "edge_length_max_nm": 30.504338462274855,
+    "lattice_type": "dna_honeycomb"
+  },
+  "triangle_mesh_4": {
+    "input_file": "triangle_mesh.hado",
+    "N per edge": 4,
+    "runtime": 0.2079904589918442,
+    "num_nts": null,
+    "num_staples": null,
+    "error": [
+      true,
+      "ERROR: Edge post-mitering is too short (34) compared to max threshold (38). Lengthen edge or reduce cross section size."
+    ],
+    "# vertices": 6,
+    "# edges": 9,
+    "edge_length_min_nm": 30.503671310662856,
+    "edge_length_mean_nm": 30.503893694533524,
+    "edge_length_max_nm": 30.504338462274855,
+    "lattice_type": "dna_honeycomb"
+  },
+  "triangle_mesh_6": {
+    "input_file": "triangle_mesh.hado",
+    "N per edge": 6,
+    "runtime": 1.6074554170045303,
+    "num_nts": 4074,
+    "num_staples": 96,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 6,
+    "# edges": 9,
+    "edge_length_min_nm": 30.503671310662856,
+    "edge_length_mean_nm": 30.503893694533524,
+    "edge_length_max_nm": 30.504338462274855,
+    "lattice_type": "dna_honeycomb"
+  },
+  "truncated_icosahedron_2": {
+    "input_file": "truncated_icosahedron.hado",
+    "N per edge": 2,
+    "runtime": 9.206327916996088,
+    "num_nts": 15970,
+    "num_staples": 380,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 60,
+    "# edges": 90,
+    "edge_length_min_nm": 29.459535277843898,
+    "edge_length_mean_nm": 29.459613620412583,
+    "edge_length_max_nm": 29.4596598733732,
+    "lattice_type": "dna_honeycomb"
+  },
+  "truncated_icosahedron_3": {
+    "input_file": "truncated_icosahedron.hado",
+    "N per edge": 3,
+    "runtime": 25.93005287500273,
+    "num_nts": 27001,
+    "num_staples": 649,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 60,
+    "# edges": 90,
+    "edge_length_min_nm": 29.459535277843898,
+    "edge_length_mean_nm": 29.459613620412583,
+    "edge_length_max_nm": 29.4596598733732,
+    "lattice_type": "dna_honeycomb"
+  },
+  "truncated_icosahedron_4": {
+    "input_file": "truncated_icosahedron.hado",
+    "N per edge": 4,
+    "runtime": 37.740669000006164,
+    "num_nts": 30639,
+    "num_staples": 732,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 60,
+    "# edges": 90,
+    "edge_length_min_nm": 29.459535277843898,
+    "edge_length_mean_nm": 29.459613620412583,
+    "edge_length_max_nm": 29.4596598733732,
+    "lattice_type": "dna_honeycomb"
+  },
+  "truncated_icosahedron_6": {
+    "input_file": "truncated_icosahedron.hado",
+    "N per edge": 6,
+    "runtime": 47.20478529200773,
+    "num_nts": 41878,
+    "num_staples": 1002,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 60,
+    "# edges": 90,
+    "edge_length_min_nm": 29.459535277843898,
+    "edge_length_mean_nm": 29.459613620412583,
+    "edge_length_max_nm": 29.4596598733732,
+    "lattice_type": "dna_honeycomb"
+  },
+  "truncated_tetrahedron_2": {
+    "input_file": "truncated_tetrahedron.hado",
+    "N per edge": 2,
+    "runtime": 0.9655926670093322,
+    "num_nts": 3528,
+    "num_staples": 84,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 12,
+    "# edges": 18,
+    "edge_length_min_nm": 32.819723026284905,
+    "edge_length_mean_nm": 32.819768336037185,
+    "edge_length_max_nm": 32.81979688948904,
+    "lattice_type": "dna_honeycomb"
+  },
+  "truncated_tetrahedron_3": {
+    "input_file": "truncated_tetrahedron.hado",
+    "N per edge": 3,
+    "runtime": 2.7747352500009583,
+    "num_nts": 6048,
+    "num_staples": 145,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 12,
+    "# edges": 18,
+    "edge_length_min_nm": 32.819723026284905,
+    "edge_length_mean_nm": 32.819768336037185,
+    "edge_length_max_nm": 32.81979688948904,
+    "lattice_type": "dna_honeycomb"
+  },
+  "truncated_tetrahedron_4": {
+    "input_file": "truncated_tetrahedron.hado",
+    "N per edge": 4,
+    "runtime": 2.6754145830054767,
+    "num_nts": 6805,
+    "num_staples": 162,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 12,
+    "# edges": 18,
+    "edge_length_min_nm": 32.819723026284905,
+    "edge_length_mean_nm": 32.819768336037185,
+    "edge_length_max_nm": 32.81979688948904,
+    "lattice_type": "dna_honeycomb"
+  },
+  "truncated_tetrahedron_6": {
+    "input_file": "truncated_tetrahedron.hado",
+    "N per edge": 6,
+    "runtime": 3.7274143750109943,
+    "num_nts": 8875,
+    "num_staples": 212,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 12,
+    "# edges": 18,
+    "edge_length_min_nm": 32.819723026284905,
+    "edge_length_mean_nm": 32.819768336037185,
+    "edge_length_max_nm": 32.81979688948904,
+    "lattice_type": "dna_honeycomb"
+  },
+  "y_junction_12": {
+    "input_file": "y_junction.hado",
+    "N per edge": 12,
+    "runtime": 0.7727496669976972,
+    "num_nts": 3279,
+    "num_staples": 84,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 4,
+    "# edges": 3,
+    "edge_length_min_nm": 33.119271351984786,
+    "edge_length_mean_nm": 33.11951423465653,
+    "edge_length_max_nm": 33.120000000000005,
+    "lattice_type": "dna_honeycomb"
+  },
+  "y_junction_18": {
+    "input_file": "y_junction.hado",
+    "N per edge": 18,
+    "runtime": 1.432570459000999,
+    "num_nts": 4590,
+    "num_staples": 118,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 4,
+    "# edges": 3,
+    "edge_length_min_nm": 33.119271351984786,
+    "edge_length_mean_nm": 33.11951423465653,
+    "edge_length_max_nm": 33.120000000000005,
+    "lattice_type": "dna_honeycomb"
+  },
+  "y_junction_30": {
+    "input_file": "y_junction.hado",
+    "N per edge": 30,
+    "runtime": 2.3644632079958683,
+    "num_nts": 7164,
+    "num_staples": 186,
+    "error": [
+      false,
+      null
+    ],
+    "# vertices": 4,
+    "# edges": 3,
+    "edge_length_min_nm": 33.119271351984786,
+    "edge_length_mean_nm": 33.11951423465653,
+    "edge_length_max_nm": 33.120000000000005,
+    "lattice_type": "dna_honeycomb"
+  }
+}

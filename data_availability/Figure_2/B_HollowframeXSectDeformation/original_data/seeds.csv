@@ -1,0 +1,73 @@
+family,design,helices_per_edge,replicate,minimize_seed,relax_seed,simulation_seed,retry_relax_seed,run_directory
+hollowframe,arrow,2,1,1545220602,702167617,503597501,,oxdna_files_prepared_0/arrow_2HB_Replicate-1
+hollowframe,arrow,2,2,2120160877,378027507,684426314,,oxdna_files_prepared_0/arrow_2HB_Replicate-2
+hollowframe,arrow,2,3,1380032419,1693395945,1373808880,,oxdna_files_prepared_0/arrow_2HB_Replicate-3
+hollowframe,arrow,6,1,1868088534,103777467,839848227,,oxdna_files_prepared_0/arrow_6HB_Replicate-1
+hollowframe,arrow,6,2,1231888089,940344162,834608149,,oxdna_files_prepared_0/arrow_6HB_Replicate-2
+hollowframe,arrow,6,3,800472174,86214690,229681100,,oxdna_files_prepared_0/arrow_6HB_Replicate-3
+hollowframe,arrow,12,1,1165346122,1028570481,2057627920,,oxdna_files_prepared_0/arrow_12HB_Replicate-1
+hollowframe,arrow,12,2,518299785,1822985621,552215216,,oxdna_files_prepared_0/arrow_12HB_Replicate-2
+hollowframe,arrow,12,3,307041363,396707998,854285177,,oxdna_files_prepared_0/arrow_12HB_Replicate-3
+hollowframe,arrow,18,1,416320949,1923481261,1747681613,,oxdna_files_prepared_0/arrow_18HB_Replicate-1
+hollowframe,arrow,18,2,1727786564,908351627,65241236,,oxdna_files_prepared_0/arrow_18HB_Replicate-2
+hollowframe,arrow,18,3,549585100,956872798,1268954211,,oxdna_files_prepared_0/arrow_18HB_Replicate-3
+hollowframe,arrow,30,1,966147482,1297664874,813017038,,oxdna_files_prepared_0/arrow_30HB_Replicate-1
+hollowframe,arrow,30,2,1389117035,58722603,1957122924,,oxdna_files_prepared_0/arrow_30HB_Replicate-2
+hollowframe,arrow,30,3,1150984237,322565169,1751151051,,oxdna_files_prepared_0/arrow_30HB_Replicate-3
+hollowframe,tetrapod,2,1,1165346122,1028570481,2057627920,,oxdna_files_prepared_2/tetrapod_2HB_Replicate-1
+hollowframe,tetrapod,2,2,518299785,1822985621,552215216,,oxdna_files_prepared_2/tetrapod_2HB_Replicate-2
+hollowframe,tetrapod,2,3,307041363,396707998,854285177,,oxdna_files_prepared_2/tetrapod_2HB_Replicate-3
+hollowframe,tetrapod,6,1,416320949,1923481261,1747681613,,oxdna_files_prepared_2/tetrapod_6HB_Replicate-1
+hollowframe,tetrapod,6,2,1727786564,908351627,65241236,,oxdna_files_prepared_2/tetrapod_6HB_Replicate-2
+hollowframe,tetrapod,6,3,549585100,956872798,1268954211,,oxdna_files_prepared_2/tetrapod_6HB_Replicate-3
+hollowframe,tetrapod,12,1,966147482,1297664874,813017038,,oxdna_files_prepared_2/tetrapod_12HB_Replicate-1
+hollowframe,tetrapod,12,2,1389117035,58722603,1957122924,,oxdna_files_prepared_2/tetrapod_12HB_Replicate-2
+hollowframe,tetrapod,12,3,1150984237,322565169,1751151051,,oxdna_files_prepared_2/tetrapod_12HB_Replicate-3
+hollowframe,tetrapod,18,1,797547785,1880360494,611218165,,oxdna_files_prepared_2/tetrapod_18HB_Replicate-1
+hollowframe,tetrapod,18,2,1918297235,36039183,929766277,,oxdna_files_prepared_2/tetrapod_18HB_Replicate-2
+hollowframe,tetrapod,18,3,389884112,936767641,847544325,,oxdna_files_prepared_2/tetrapod_18HB_Replicate-3
+hollowframe,tetrapod,30,1,1545220602,702167617,503597501,,oxdna_files_prepared_3/tetrapod_30HB_Replicate-1
+hollowframe,tetrapod,30,2,2120160877,378027507,684426314,,oxdna_files_prepared_3/tetrapod_30HB_Replicate-2
+hollowframe,tetrapod,30,3,1380032419,1693395945,1373808880,,oxdna_files_prepared_3/tetrapod_30HB_Replicate-3
+hollowframe,y_junction,2,1,1868088534,103777467,839848227,,oxdna_files_prepared_3/y junction_2HB_Replicate-1
+hollowframe,y_junction,2,2,1231888089,940344162,834608149,,oxdna_files_prepared_3/y junction_2HB_Replicate-2
+hollowframe,y_junction,2,3,800472174,86214690,229681100,,oxdna_files_prepared_3/y junction_2HB_Replicate-3
+hollowframe,y_junction,6,1,1165346122,1028570481,2057627920,,oxdna_files_prepared_3/y junction_6HB_Replicate-1
+hollowframe,y_junction,6,2,518299785,1822985621,552215216,,oxdna_files_prepared_3/y junction_6HB_Replicate-2
+hollowframe,y_junction,6,3,307041363,396707998,854285177,,oxdna_files_prepared_3/y junction_6HB_Replicate-3
+hollowframe,y_junction,12,1,416320949,1923481261,1747681613,,oxdna_files_prepared_3/y junction_12HB_Replicate-1
+hollowframe,y_junction,12,2,1727786564,908351627,65241236,,oxdna_files_prepared_3/y junction_12HB_Replicate-2
+hollowframe,y_junction,12,3,549585100,956872798,1268954211,,oxdna_files_prepared_3/y junction_12HB_Replicate-3
+hollowframe,y_junction,18,1,966147482,1297664874,813017038,,oxdna_files_prepared_3/y junction_18HB_Replicate-1
+hollowframe,y_junction,18,2,1389117035,58722603,1957122924,,oxdna_files_prepared_3/y junction_18HB_Replicate-2
+hollowframe,y_junction,18,3,1150984237,322565169,1751151051,,oxdna_files_prepared_3/y junction_18HB_Replicate-3
+hollowframe,y_junction,30,1,797547785,1880360494,611218165,,oxdna_files_prepared_3/y junction_30HB_Replicate-1
+hollowframe,y_junction,30,2,1918297235,36039183,929766277,,oxdna_files_prepared_3/y junction_30HB_Replicate-2
+hollowframe,y_junction,30,3,389884112,936767641,847544325,,oxdna_files_prepared_3/y junction_30HB_Replicate-3
+wireframe,cube,2,1,797547785,1880360494,611218165,,oxdna_files_prepared_0/cube_2HB_Replicate-1
+wireframe,cube,2,2,1918297235,36039183,929766277,,oxdna_files_prepared_0/cube_2HB_Replicate-2
+wireframe,cube,2,3,389884112,936767641,847544325,,oxdna_files_prepared_0/cube_2HB_Replicate-3
+wireframe,cube,4,1,1545220602,702167617,503597501,,oxdna_files_prepared_1/cube_4HB_Replicate-1
+wireframe,cube,4,2,2120160877,378027507,684426314,,oxdna_files_prepared_1/cube_4HB_Replicate-2
+wireframe,cube,4,3,1380032419,1693395945,1373808880,,oxdna_files_prepared_1/cube_4HB_Replicate-3
+wireframe,cube,6,1,1868088534,103777467,839848227,,oxdna_files_prepared_1/cube_6HB_Replicate-1
+wireframe,cube,6,2,1231888089,940344162,834608149,,oxdna_files_prepared_1/cube_6HB_Replicate-2
+wireframe,cube,6,3,800472174,86214690,229681100,,oxdna_files_prepared_1/cube_6HB_Replicate-3
+wireframe,octahedron,2,1,1165346122,1028570481,2057627920,,oxdna_files_prepared_1/octahedron_2HB_Replicate-1
+wireframe,octahedron,2,2,518299785,1822985621,552215216,,oxdna_files_prepared_1/octahedron_2HB_Replicate-2
+wireframe,octahedron,2,3,307041363,396707998,854285177,,oxdna_files_prepared_1/octahedron_2HB_Replicate-3
+wireframe,octahedron,4,1,416320949,1923481261,1747681613,,oxdna_files_prepared_1/octahedron_4HB_Replicate-1
+wireframe,octahedron,4,2,1727786564,908351627,65241236,,oxdna_files_prepared_1/octahedron_4HB_Replicate-2
+wireframe,octahedron,4,3,549585100,956872798,1268954211,,oxdna_files_prepared_1/octahedron_4HB_Replicate-3
+wireframe,octahedron,6,1,966147482,1297664874,813017038,,oxdna_files_prepared_1/octahedron_6HB_Replicate-1
+wireframe,octahedron,6,2,1389117035,58722603,1957122924,1957122925,oxdna_files_prepared_1/octahedron_6HB_Replicate-2
+wireframe,octahedron,6,3,1150984237,322565169,1751151051,,oxdna_files_prepared_1/octahedron_6HB_Replicate-3
+wireframe,tetrahedron,2,1,797547785,1880360494,611218165,611218166,oxdna_files_prepared_1/tetrahedron_2HB_Replicate-1
+wireframe,tetrahedron,2,2,1918297235,36039183,929766277,,oxdna_files_prepared_1/tetrahedron_2HB_Replicate-2
+wireframe,tetrahedron,2,3,389884112,936767641,847544325,,oxdna_files_prepared_1/tetrahedron_2HB_Replicate-3
+wireframe,tetrahedron,4,1,1545220602,702167617,503597501,,oxdna_files_prepared_2/tetrahedron_4HB_Replicate-1
+wireframe,tetrahedron,4,2,2120160877,378027507,684426314,,oxdna_files_prepared_2/tetrahedron_4HB_Replicate-2
+wireframe,tetrahedron,4,3,1380032419,1693395945,1373808880,,oxdna_files_prepared_2/tetrahedron_4HB_Replicate-3
+wireframe,tetrahedron,6,1,1868088534,103777467,839848227,,oxdna_files_prepared_2/tetrahedron_6HB_Replicate-1
+wireframe,tetrahedron,6,2,1231888089,940344162,834608149,,oxdna_files_prepared_2/tetrahedron_6HB_Replicate-2
+wireframe,tetrahedron,6,3,800472174,86214690,229681100,,oxdna_files_prepared_2/tetrahedron_6HB_Replicate-3

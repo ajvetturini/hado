@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import asdict, dataclass
 from typing import Any
 import numpy as np
 
@@ -24,6 +24,20 @@ class LatticeConfig:
     staple_xovers: tuple
     forward_angle_to_index: tuple[tuple[float, int], ...]
     reverse_angle_to_index: tuple[tuple[float, int], ...]
+
+    def to_dict(self) -> dict[str, Any]:
+        """Return a serializable definition, including custom crossover rules."""
+        return asdict(self)
+
+    @classmethod
+    def from_dict(cls, data: dict[str, Any]) -> LatticeConfig:
+        """Restore a definition after JSON has converted its tuples to lists."""
+        def restore_tuples(value):
+            if isinstance(value, (list, tuple)):
+                return tuple(restore_tuples(item) for item in value)
+            return value
+
+        return cls(**{key: restore_tuples(value) for key, value in data.items()})
 
     @property
     def helix_spacing(self) -> float:

@@ -17,7 +17,6 @@ from hado.core.automation.autostaple.staple_extensions import (
     _make_staple_ends_flush,
 )
 from hado.core.automation.model.nucleotide_model import HadoNucleotideModel
-from hado.core.automation.routing.lattice import get_lattice_config
 from hado.core.utils import MAX_NUM_NTS_FOR_HADO_AUTOBREAK
 
 def autostaple_hollowframe(design: HadoNucleotideModel,
@@ -53,12 +52,11 @@ def autostaple_hollowframe(design: HadoNucleotideModel,
     :rtype: HadoNucleotideModel
     """
     staple_args = design.staple_args
-    lattice_type = design.scaffold_args.lattice_type
     staple_xovers = []
     verbose = kwargs.get('verbose', False)
     very_long_staple_easy_break = int(kwargs.get('base_staple_length_to_simple_break', 500))
 
-    lattice_config = get_lattice_config(lattice_type)
+    lattice_config = design.scaffold_args.lattice_config
     if lattice_config.period <= 0:
         raise ValueError('ERROR: Autostapling requires a periodic lattice configuration.')
 

@@ -126,7 +126,7 @@ class OxDNASystem:
     def _init_system(self):
         """Convert the hado nucleotide model into oxDNA monomer data."""
         self._build_helix_frames_and_centers()
-        if self.model.scaffold_args.lattice_type == 'dna_honeycomb':
+        if self.model.scaffold_args.lattice_config.grid_type == 'honeycomb':
             self.helix_phase_offsets = {helix: 0.0 for helix in self.helix_frames}
         else:
             self.helix_phase_offsets = self._relax_helix_phase_offsets()
